@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans Bengali",
+    sans-serif;
+  background: #f3f4f6;
+  margin: 0;
+  padding: 20px;
+}
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px;
+  max-width: 900px;
+  margin: 10px auto;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+.center {
+  text-align: center;
+}
+.hidden {
+  display: none;
+}
+input,
+select {
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 0;
+  background: #0ea5a4;
+  color: #fff;
+  cursor: pointer;
+}
+button.danger {
+  background: #ef4444;
+}
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.timer {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.question {
+  padding: 12px;
+  border: 1px solid #eef2f7;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.q-title {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.options label {
+  display: block;
+  padding: 6px 8px;
+  border-radius: 6px;
+  margin: 6px 0;
+  border: 1px solid transparent;
+}
+.options input[type="radio"] {
+  margin-right: 8px;
+}
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+@media (max-width: 600px) {
+  .card {
+    padding: 12px;
+  }
+}
+.muted {
+  color: #6b7280;
+  font-size: 0.9rem;
+}

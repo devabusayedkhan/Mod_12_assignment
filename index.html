@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz Assignment - Module 12</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app">
+    <section id="login-screen" class="card center">
+      <h1>Quiz Login</h1>
+      <p>নাম এবং ইমেইল দিয়ে লগইন করুন</p>
+      <input id="name" placeholder="Your name" />
+      <input id="email" placeholder="Your email" />
+      <button id="loginBtn">Login</button>
+      <p class="muted">Quiz date range: <span id="daterange-text"></span></p>
+      <p id="blocked-msg" class="muted" style="color:#b91c1c"></p>
+    </section>
+
+    <section id="quiz-screen" class="hidden card">
+      <div class="quiz-header">
+        <div>
+          <strong id="user-name"></strong><br />
+          <small id="attempt-info"></small>
+        </div>
+        <div>
+          <button id="logoutBtn" class="danger">Logout</button>
+        </div>
+      </div>
+
+      <div class="timer">Time left: <span id="timer">20:00</span></div>
+
+      <form id="quizForm">
+        <div id="questions"></div>
+
+        <div class="actions">
+          <button type="button" id="submitBtn">Submit</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="result-screen" class="hidden card center">
+      <h2>Result</h2>
+      <p id="score-text"></p>
+      <p id="attempt-text"></p>
+      <button id="retryBtn">Take Quiz Again</button>
+      <button id="backLoginBtn">Back to Login</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
